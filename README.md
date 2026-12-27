@@ -1,5 +1,7 @@
 # pi-smart-compaction
 
+English · [简体中文](README.zh-CN.md)
+
 Decision-aware summaries for Pi. No new commands, background jobs, or separate memory database. Tested with Pi 1.11.0 and Node 24.
 
 ## Install
