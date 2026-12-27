@@ -1,0 +1,16 @@
+{
+  "name": "pi-smart-compaction",
+  "version": "0.1.0",
+  "description": "Decision-aware summaries for automatic and manual Pi compaction",
+  "type": "module",
+  "keywords": ["pi-package"],
+  "files": ["src", "README.md"],
+  "pi": { "extensions": ["./src/index.ts"] },
+  "scripts": { "typecheck": "tsc --noEmit", "test": "bun test" },
+  "peerDependencies": { "@earendil-works/pi-coding-agent": ">=1.11.0 <2" },
+  "devDependencies": {
+    "@earendil-works/pi-coding-agent": "1.11.0",
+    "@types/bun": "^1.3.0",
+    "typescript": "^6.0.0"
+  }
+}
